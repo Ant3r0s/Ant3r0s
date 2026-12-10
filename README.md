@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ant3r0s/taller-plasma/main/assets/icono-taller.png" width="92" alt="Emblema de cobre del Taller">
+  <img src="https://raw.githubusercontent.com/Ant3r0s/taller-plasma/main/assets/avatar-taller.jpg" width="92" alt="Autómata de cobre del Taller">
   <h1>Ant3r0s</h1>
   <p>Desarrollo herramientas para Linux, automatización de escritorio e IA local.</p>
 </div>
@@ -12,4 +12,4 @@ Monté el Taller para reunir en un mismo escritorio los accesos que uso a diario
 
 Forja permite pedir un prototipo, revisar su código y probarlo en un entorno aislado. El repositorio incluye la panorámica, los widgets y una guía de instalación.
 
-**[Explorar Taller](https://github.com/Ant3r0s/taller-plasma) · [Instalar](https://github.com/Ant3r0s/taller-plasma#instalar)**
+**[Explorar Taller](https://github.com/Ant3r0s/taller-plasma) · [Descargar la primera edición](https://github.com/Ant3r0s/taller-plasma/releases/latest)**
