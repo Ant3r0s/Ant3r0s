@@ -1,15 +1,15 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ant3r0s/taller-plasma/main/assets/avatar-taller.jpg" width="92" alt="Autómata de cobre del Taller">
+  <a href="https://github.com/Ant3r0s/agora-os"><img src="https://raw.githubusercontent.com/Ant3r0s/agora-os/main/logo.svg" width="96" height="96" alt="Á de vidrio de Ágora OS"></a>
   <h1>Ant3r0s</h1>
-  <p>Desarrollo herramientas para Linux, automatización de escritorio e IA local.</p>
+  <p>Estoy desarrollando <strong>Ágora OS</strong>, un escritorio de vidrio para Linux y KDE Plasma.</p>
 </div>
 
-[![Panorámica del Taller](https://raw.githubusercontent.com/Ant3r0s/taller-plasma/main/payload/share/taller/panorama.png)](https://github.com/Ant3r0s/taller-plasma)
+[![Vitral, el escritorio de Ágora OS](https://raw.githubusercontent.com/Ant3r0s/agora-os/main/capturas/primeros.webp)](https://github.com/Ant3r0s/agora-os)
 
-## Proyecto destacado · Taller para KDE Plasma
+## Mi proyecto principal · Ágora OS
 
-Monté el Taller para reunir en un mismo escritorio los accesos que uso a diario, la voz en español y los agentes que preparan o ejecutan encargos. Funciona con un monitor HDMI o con el portátil solo.
+Quiero que dos aplicaciones abiertas puedan colaborar. En Ágora puedo unir dos ventanas y pedirle a Claude que las compare, o vincular un asistente a una para trabajar con el contexto que elijo compartir. La respuesta puede volver al Editor como propuesta o al Correo como borrador.
 
-Forja permite pedir un prototipo, revisar su código y probarlo en un entorno aislado. El repositorio incluye la panorámica, los widgets y una guía de instalación.
+**Vitral** convierte ventanas y barra de tareas en láminas de vidrio sobre una ciudad interactiva. La **Isla dinámica** reúne búsqueda, avisos y música. En la ciudad, cada proyecto puede tener su edificio y cada encargo deja un resultado al que volver.
 
-**[Explorar Taller](https://github.com/Ant3r0s/taller-plasma) · [Descargar la primera edición](https://github.com/Ant3r0s/taller-plasma/releases/latest)**
+**[Explorar Ágora OS](https://github.com/Ant3r0s/agora-os) · [Ver la demo de 70 segundos](https://github.com/Ant3r0s/agora-os#demo)**
